@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Monthly Workshops &amp; Spot Requests | Riverbend Yoga Studio</title>
   <link rel="stylesheet" href="public/css/styles.css">
+  <script src="public/js/main.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -59,6 +60,7 @@
         Interested in a class, private session, or monthly workshop? Share a few details below and
         our team will follow up with availability and next steps.
       </p>
+      <p id="restored-prefs-note" class="restored-note" aria-live="polite"></p>
 
       <form class="spot-form" action="#" method="post">
         <fieldset>
@@ -67,11 +69,13 @@
           <div class="form-field">
             <label for="student-name">Name (required)</label>
             <input type="text" id="student-name" name="studentName" required minlength="2" maxlength="100" autocomplete="name" placeholder="Enter your full name">
+            <span id="name-error" class="field-error" role="alert" aria-live="polite"></span>
           </div>
 
           <div class="form-field">
             <label for="student-email">Email (required)</label>
             <input type="email" id="student-email" name="studentEmail" required autocomplete="email" placeholder="you@example.com">
+            <span id="email-error" class="field-error" role="alert" aria-live="polite"></span>
           </div>
 
           <div class="form-field">
@@ -82,6 +86,7 @@
               <option value="phone-call">Phone Call</option>
               <option value="text-message">Text Message</option>
             </select>
+            <span id="contact-error" class="field-error" role="alert" aria-live="polite"></span>
           </div>
         </fieldset>
 
@@ -101,6 +106,7 @@
               <option value="balance-joint-workshop">Workshop: Steady Balance &amp; Joint Care</option>
               <option value="evening-restorative-workshop">Workshop: Evening Restorative &amp; Guided Breath</option>
             </select>
+            <span id="interest-error" class="field-error" role="alert" aria-live="polite"></span>
           </div>
 
           <div class="form-field">
@@ -111,15 +117,18 @@
               <option value="some-experience">Some Experience / Returning</option>
               <option value="regular-practice">Comfortable with Regular Practice</option>
             </select>
+            <span id="experience-error" class="field-error" role="alert" aria-live="polite"></span>
           </div>
 
           <div class="form-field">
             <label for="student-message">Message (questions, preferred days/times, or prop/accessibility notes)</label>
             <textarea id="student-message" name="studentMessage" rows="5" cols="45" maxlength="1000" placeholder="Share any questions, preferred times, or helpful notes for our team..."></textarea>
+            <span id="message-error" class="field-error" role="alert" aria-live="polite"></span>
           </div>
         </fieldset>
 
         <button class="submit-btn" type="submit">Request a Spot</button>
+        <div id="form-status-message" class="form-status" role="status" aria-live="polite"></div>
       </form>
     </section>
   </main>
