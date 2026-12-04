@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Services &amp; Pricing | Riverbend Yoga Studio</title>
   <link rel="stylesheet" href="public/css/styles.css">
+  <script src="public/js/main.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -57,6 +58,33 @@
           </p>
         </article>
       </div>
+    </section>
+
+    <section id="class-matcher-widget" class="content-section" aria-labelledby="matcher-heading">
+      <h2 id="matcher-heading">Find Your Best-Fit Class &amp; Props</h2>
+      <p>
+        Select what matters most to you right now and compare class styles. Your selection is saved
+        in your browser so it stays ready if you return or visit our spot request form.
+      </p>
+
+      <div class="matcher-controls">
+        <div class="control-group" role="group" aria-label="Filter by visitor focus">
+          <span class="control-label">Focus:</span>
+          <button type="button" class="filter-btn" data-focus-filter="all">All Classes</button>
+          <button type="button" class="filter-btn" data-focus-filter="beginners">Beginners &amp; Ease</button>
+          <button type="button" class="filter-btn" data-focus-filter="busy-professionals">Busy Professionals</button>
+          <button type="button" class="filter-btn" data-focus-filter="older-adults">Older Adults &amp; Joint Care</button>
+        </div>
+
+        <div class="control-group" role="group" aria-label="Select a class style to inspect">
+          <span class="control-label">Class Style:</span>
+          <button type="button" class="filter-btn" data-class-select="gentle">Gentle &amp; Mobility</button>
+          <button type="button" class="filter-btn" data-class-select="vinyasa">Mindful Vinyasa</button>
+          <button type="button" class="filter-btn" data-class-select="restorative">Restorative Yoga</button>
+        </div>
+      </div>
+
+      <div id="matcher-result" class="matcher-result" aria-live="polite"></div>
     </section>
 
     <section class="content-section" aria-labelledby="private-heading">
