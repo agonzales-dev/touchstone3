@@ -1,5 +1,3 @@
-/* Riverbend Yoga Studio — Touchstone 3 Stylesheet (Mobile-First) */
-
 :root {
   --bg-linen: #F7F5F0;
   --surface-card: #FFFFFF;
@@ -400,4 +398,102 @@ textarea:focus {
     align-items: center;
     flex-wrap: wrap;
   }
+}
+
+.matcher-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin: 1rem 0;
+}
+
+.control-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.control-label {
+  font-weight: 700;
+  margin-right: 0.25rem;
+  color: var(--ink-forest);
+}
+
+.filter-btn {
+  background-color: var(--bg-linen);
+  color: var(--ink-forest);
+  border: 1px solid var(--accent-sage);
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn:focus {
+  background-color: var(--accent-sage-soft);
+}
+
+.filter-btn.is-active {
+  background-color: var(--ink-forest);
+  color: var(--surface-card);
+  border-color: var(--ink-forest);
+}
+
+.filter-btn.is-dimmed {
+  opacity: 0.65;
+}
+
+.matcher-result {
+  background-color: var(--accent-sage-soft);
+  border-left: 4px solid var(--accent-sage);
+  border-radius: 6px;
+  padding: 1rem 1.15rem;
+  margin-top: 0.75rem;
+}
+
+.matcher-cta {
+  margin-bottom: 0;
+}
+
+.restored-note {
+  font-size: 0.92rem;
+  color: var(--accent-sage);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.field-error {
+  display: block;
+  min-height: 1.2rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #8B1E1E;
+}
+
+.input-error {
+  border-color: #8B1E1E;
+  background-color: #FFF6F6;
+}
+
+.form-status {
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.form-status.is-error {
+  background-color: #FFF6F6;
+  color: #8B1E1E;
+  border: 1px solid #8B1E1E;
+}
+
+.form-status.is-success {
+  background-color: var(--accent-sage-soft);
+  color: var(--ink-forest);
+  border: 1px solid var(--accent-sage);
 }
