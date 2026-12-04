@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monthly Workshops &amp; Spot Requests | Riverbend Yoga Studio</title>
+  <link rel="stylesheet" href="public/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html">
+        <img class="brand-logo" src="public/images/yoga-logo_c.png" alt="Riverbend Yoga Studio logo">
+        <span>Riverbend Yoga Studio</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html" aria-current="page">Events</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="content-section" aria-labelledby="workshops-heading">
+      <h1 id="workshops-heading">Monthly Workshops &amp; Spot Requests</h1>
+      <p>
+        Each month we host small-group workshops designed to deepen practical skills at a
+        relaxed, supportive pace.
+      </p>
+
+      <figure class="workshop-figure">
+        <img src="public/images/yoga-workshop_c.png" alt="Small group of yoga students gathered on mats with props during a guided weekend workshop">
+        <figcaption>Weekend Foundations Workshop: Exploring supportive alignment and unhurried breath in a small group.</figcaption>
+      </figure>
+
+      <h2>Upcoming Monthly Workshop Schedule</h2>
+      <ul>
+        <li><strong>Yoga 101 for Total Beginners (First Saturday, 10:00 AM):</strong> Learn foundational poses, prop setup, and breathing basics with zero pressure.</li>
+        <li><strong>Neck, Shoulders &amp; Desk Relief (Second Saturday, 1:30 PM):</strong> Practical mobility and release techniques for computer and desk workers.</li>
+        <li><strong>Steady Balance &amp; Joint Care (Third Saturday, 10:30 AM):</strong> Gentle stability and supported movement designed with older adults in mind.</li>
+        <li><strong>Evening Restorative &amp; Guided Breath (Fourth Sunday, 4:00 PM):</strong> Deeply supported rest and slow breathing to reset for the week ahead.</li>
+      </ul>
+
+      <h2>Studio Welcome Video</h2>
+      <video controls preload="metadata" width="480">
+        <source src="public/video/yoga-intro_c.mp4" type="video/mp4">
+        Your browser does not support embedded video. You can view the studio welcome video directly
+        by downloading <a href="public/video/yoga-intro_c.mp4">yoga-intro_c.mp4</a>.
+      </video>
+    </section>
+
+    <section class="content-section" aria-labelledby="request-form-heading">
+      <h2 id="request-form-heading">Request a Spot</h2>
+      <p>
+        Interested in a class, private session, or monthly workshop? Share a few details below and
+        our team will follow up with availability and next steps.
+      </p>
+
+      <form class="spot-form" action="#" method="post">
+        <fieldset>
+          <legend>Your Contact Information</legend>
+
+          <div class="form-field">
+            <label for="student-name">Name (required)</label>
+            <input type="text" id="student-name" name="studentName" required minlength="2" maxlength="100" autocomplete="name" placeholder="Enter your full name">
+          </div>
+
+          <div class="form-field">
+            <label for="student-email">Email (required)</label>
+            <input type="email" id="student-email" name="studentEmail" required autocomplete="email" placeholder="you@example.com">
+          </div>
+
+          <div class="form-field">
+            <label for="preferred-contact">Preferred Contact Method (required)</label>
+            <select id="preferred-contact" name="preferredContact" required>
+              <option value="">Select a contact method</option>
+              <option value="email">Email</option>
+              <option value="phone-call">Phone Call</option>
+              <option value="text-message">Text Message</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Class or Workshop Interest &amp; Experience</legend>
+
+          <div class="form-field">
+            <label for="interest-selection">Class or Event Interest (required)</label>
+            <select id="interest-selection" name="interestSelection" required>
+              <option value="">Choose a class, session, or workshop</option>
+              <option value="gentle-morning-flow">Gentle Morning Flow</option>
+              <option value="mindful-vinyasa">Mindful Vinyasa</option>
+              <option value="restorative-yoga">Restorative Yoga</option>
+              <option value="private-session">Private or Small-Group Session</option>
+              <option value="yoga-101-workshop">Workshop: Yoga 101 for Total Beginners</option>
+              <option value="desk-relief-workshop">Workshop: Neck, Shoulders &amp; Desk Relief</option>
+              <option value="balance-joint-workshop">Workshop: Steady Balance &amp; Joint Care</option>
+              <option value="evening-restorative-workshop">Workshop: Evening Restorative &amp; Guided Breath</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="experience-level">Experience Level (required)</label>
+            <select id="experience-level" name="experienceLevel" required>
+              <option value="">Select your experience level</option>
+              <option value="brand-new">Brand New to Yoga</option>
+              <option value="some-experience">Some Experience / Returning</option>
+              <option value="regular-practice">Comfortable with Regular Practice</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="student-message">Message (questions, preferred days/times, or prop/accessibility notes)</label>
+            <textarea id="student-message" name="studentMessage" rows="5" cols="45" maxlength="1000" placeholder="Share any questions, preferred times, or helpful notes for our team..."></textarea>
+          </div>
+        </fieldset>
+
+        <button class="submit-btn" type="submit">Request a Spot</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Riverbend Yoga Studio &bull; 418 Riverbend Way, Suite 102 &bull; Calm, inclusive yoga for every body.</p>
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+        </ul>
+      </nav>
+      <p><small>&copy; 2026 Riverbend Yoga Studio. All rights reserved.</small></p>
+    </div>
+  </footer>
+</body>
+</html>
